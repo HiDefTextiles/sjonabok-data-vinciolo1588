@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-vinciolo1588",
+  "source_url": "https://www.metmuseum.org/art/collection/search/358422",
+  "object": {
+    "code": "vinciolo1588",
+    "title": "Les Singuliers et Nouveaux Portraicts...",
+    "author": "",
+    "publisher": "Jean Le Clerc le jeune",
+    "place": "Paris",
+    "year": 1588,
+    "first_edition": 1587,
+    "holder": "The Metropolitan Museum of Art",
+    "accession": "18.68(1-93)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/358422",
+    "rights": "Public-domain designs. Met Open Access source images (CC0).",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 34 draft grids",
+    "work_group": "vinciolo-singuliers",
+    "notes": "Federico de Vinciolo designed the patterns. Part I is reticella. The first pass targets the part II counted net embroidery. The Archive scan sometimes includes several originals on one scan page."
+  },
+  "overview": {
+    "archive_page_count": 80,
+    "eligible_design_pages": 31,
+    "archive_date_as_listed": "1588"
+  },
+  "references": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/358422",
+      "description": "<div>Vinciolo, Federico de. (1588). <i>Les singvliers et novveavx pourtraicts, du seigneur Federic Vinciolo Venitien, pour toutes sortes d'ouurages de lingerie. Dediela Royne: Derechef et povr la cinquiesme fois augmentez, outre le reseau premierle point couppé lacis de plusieurs beaux differents pourtraits de reseau de point compté, auec le nombre des mailles, choses non encore veuë ny inuentee</i>. Paris: par Jean Le Clerc le jeune, au mont Saint Hilaire, au Chef Sainct Denis, pres le clos Bruneau.</div><div><br /></div>Title page, frontispiece portrait of Henri III, King of France and Poland (1551–1589); portrait of Louise de Lorraine-Vaudemont (French, Nomény 1553–1601 Moulins) , Queen of France; sonnet, extract of privilege; dedication; Part I: 36 designs for reticella; Part II: illustrated title page and 47 designs for net embroidery (15 leaves have empty grid patterns printed on verso); hand-drawn design (verso of second to last page); arms of Henry III on verso of last page.<br /><br />Dimensions: 8 1/16 x 6 5/16 in. (20.5 x 16 cm)<br /><div>MET Accession Number: 18.68</div><div><br /></div>Available at: https://www.metmuseum.org/art/collection/search/358422<br /><div>Identified as Open Access, CC0, by The Metropolitan Museum of Art (New York, New York).</div><div><br /></div>Related to the series:<br />1. Charted Embroidery Patterns of the Renaissance <br />2. Early Modern Embroidery and Lace Pattern Books"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/Vinciolo1588SinguliersMET",
+      "role": "exact source scan"
+    }
+  ]
+}

@@ -1,0 +1,2431 @@
+{
+  "toolkit_revision": "6b4f3183406563617712e04dfdfea71b070d9821",
+  "archive_item": "Vinciolo1588SinguliersMET",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n0/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n0_b1",
+          "box": [
+            152,
+            545,
+            1093,
+            730
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 20,
+          "cols": 101,
+          "pitch_x": 9.35,
+          "pitch_y": 9.35,
+          "threshold": 0.671,
+          "uncertain": 364,
+          "fill": 0.491
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n1/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            3165,
+            661,
+            3851,
+            1196
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 31,
+          "cols": 39,
+          "pitch_x": 17.29,
+          "pitch_y": 17.29,
+          "threshold": 0.514,
+          "uncertain": 237,
+          "fill": 0.456
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n2/mode/1up",
+      "request_scale": 1,
+      "status": "incomplete",
+      "error": "HTTP Error 404: Not Found",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n3/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n4/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '-c', 'import cv2,runpy;cv2.setNumThreads(1);runpy.run_path(\"/workspace/sjonabok/books/woodcut.py\",run_name=\"__main__\")', '/tmp/sjonabok-breadth-four/vinciolo1588/n4.jpg', '/tmp/sjonabok-breadth-four/vinciolo1588/drafts']' timed out after 35 seconds",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n5/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n5_b1",
+          "box": [
+            321,
+            279,
+            957,
+            910
+          ],
+          "angle": -0.7500000000000062,
+          "rows": 31,
+          "cols": 31,
+          "pitch_x": 18.59,
+          "pitch_y": 18.59,
+          "threshold": 0.451,
+          "uncertain": 343,
+          "fill": 0.494
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n6/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            261,
+            209,
+            891,
+            1004
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 50,
+          "cols": 41,
+          "pitch_x": 15.71,
+          "pitch_y": 15.71,
+          "threshold": 0.667,
+          "uncertain": 672,
+          "fill": 0.479
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n7/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n7_b1",
+          "box": [
+            272,
+            414,
+            869,
+            1019
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 26,
+          "cols": 25,
+          "pitch_x": 23.35,
+          "pitch_y": 23.35,
+          "threshold": 0.635,
+          "uncertain": 19,
+          "fill": 0.562
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n8/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            284,
+            225,
+            911,
+            1019
+          ],
+          "angle": -2.5,
+          "rows": 62,
+          "cols": 49,
+          "pitch_x": 12.72,
+          "pitch_y": 12.72,
+          "threshold": 0.667,
+          "uncertain": 838,
+          "fill": 0.447
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n9/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            1162,
+            855,
+            3400,
+            1174
+          ],
+          "angle": 2.0999999999999837,
+          "rows": 4,
+          "cols": 31,
+          "pitch_x": 72.87,
+          "pitch_y": 72.87,
+          "threshold": 0.616,
+          "uncertain": 23,
+          "fill": 0.516
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n10/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            338,
+            288,
+            813,
+            802
+          ],
+          "angle": -2.5,
+          "rows": 6,
+          "cols": 16,
+          "pitch_x": 28.8,
+          "pitch_y": 28.8,
+          "threshold": 0.682,
+          "uncertain": 13,
+          "fill": 0.688
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n11/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            297,
+            355,
+            871,
+            885
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 23,
+          "cols": 26,
+          "pitch_x": 23.23,
+          "pitch_y": 23.23,
+          "threshold": 0.639,
+          "uncertain": 37,
+          "fill": 0.538
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n12/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            1099,
+            1081,
+            3472,
+            3444
+          ],
+          "angle": 1.149999999999987,
+          "rows": 59,
+          "cols": 58,
+          "pitch_x": 40.47,
+          "pitch_y": 40.47,
+          "threshold": 0.455,
+          "uncertain": 705,
+          "fill": 0.561
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n13/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n13_b1",
+          "box": [
+            257,
+            282,
+            870,
+            938
+          ],
+          "angle": -0.250000000000008,
+          "rows": 37,
+          "cols": 37,
+          "pitch_x": 16.12,
+          "pitch_y": 16.12,
+          "threshold": 0.447,
+          "uncertain": 343,
+          "fill": 0.484
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n14/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n15/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n16/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            249,
+            269,
+            878,
+            872
+          ],
+          "angle": -1.3000000000000043,
+          "rows": 18,
+          "cols": 17,
+          "pitch_x": 31.44,
+          "pitch_y": 31.44,
+          "threshold": 0.4,
+          "uncertain": 130,
+          "fill": 0.379
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n17/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n18/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            1156,
+            962,
+            3657,
+            3614
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 79,
+          "cols": 75,
+          "pitch_x": 30.0,
+          "pitch_y": 30.0,
+          "threshold": 0.478,
+          "uncertain": 1146,
+          "fill": 0.545
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n19/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            244,
+            216,
+            879,
+            855
+          ],
+          "angle": -0.800000000000006,
+          "rows": 8,
+          "cols": 15,
+          "pitch_x": 40.72,
+          "pitch_y": 40.72,
+          "threshold": 0.427,
+          "uncertain": 46,
+          "fill": 0.392
+        },
+        {
+          "name": "n19_b2",
+          "box": [
+            244,
+            216,
+            879,
+            855
+          ],
+          "angle": -0.800000000000006,
+          "rows": 6,
+          "cols": 15,
+          "pitch_x": 40.72,
+          "pitch_y": 40.72,
+          "threshold": 0.427,
+          "uncertain": 35,
+          "fill": 0.7
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n20/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n21/mode/1up",
+      "request_scale": 1,
+      "status": "incomplete",
+      "error": "HTTP Error 404: Not Found",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n22/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            1144,
+            1036,
+            3572,
+            3708
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 98,
+          "cols": 99,
+          "pitch_x": 24.55,
+          "pitch_y": 24.55,
+          "threshold": 0.49,
+          "uncertain": 1319,
+          "fill": 0.571
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n23/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n24/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n25/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n26/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n27/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n27_b1",
+          "box": [
+            305,
+            214,
+            859,
+            980
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 21,
+          "cols": 21,
+          "pitch_x": 25.78,
+          "pitch_y": 25.78,
+          "threshold": 0.612,
+          "uncertain": 75,
+          "fill": 0.478
+        },
+        {
+          "name": "n27_b2",
+          "box": [
+            305,
+            214,
+            859,
+            980
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 8,
+          "cols": 20,
+          "pitch_x": 25.78,
+          "pitch_y": 25.78,
+          "threshold": 0.612,
+          "uncertain": 62,
+          "fill": 0.35
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n28/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n29/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n29_b1",
+          "box": [
+            150,
+            150,
+            678,
+            808
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 46,
+          "cols": 42,
+          "pitch_x": 12.31,
+          "pitch_y": 12.31,
+          "threshold": 0.604,
+          "uncertain": 237,
+          "fill": 0.404
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n30/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            150,
+            150,
+            715,
+            904
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 30,
+          "cols": 33,
+          "pitch_x": 16.88,
+          "pitch_y": 16.88,
+          "threshold": 0.608,
+          "uncertain": 147,
+          "fill": 0.444
+        },
+        {
+          "name": "n30_b2",
+          "box": [
+            150,
+            150,
+            715,
+            904
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 33,
+          "pitch_x": 16.88,
+          "pitch_y": 16.88,
+          "threshold": 0.608,
+          "uncertain": 25,
+          "fill": 0.412
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n31/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n31_b1",
+          "box": [
+            150,
+            239,
+            750,
+            924
+          ],
+          "angle": -1.100000000000005,
+          "rows": 42,
+          "cols": 39,
+          "pitch_x": 15.36,
+          "pitch_y": 15.36,
+          "threshold": 0.624,
+          "uncertain": 238,
+          "fill": 0.46
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n32/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            150,
+            150,
+            713,
+            940
+          ],
+          "angle": -0.9500000000000055,
+          "rows": 64,
+          "cols": 51,
+          "pitch_x": 10.76,
+          "pitch_y": 10.76,
+          "threshold": 0.51,
+          "uncertain": 394,
+          "fill": 0.532
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n33/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n33_b1",
+          "box": [
+            150,
+            646,
+            675,
+            919
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 41,
+          "cols": 102,
+          "pitch_x": 5.13,
+          "pitch_y": 5.13,
+          "threshold": 0.569,
+          "uncertain": 515,
+          "fill": 0.388
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n34/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            150,
+            252,
+            786,
+            847
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 47,
+          "cols": 53,
+          "pitch_x": 11.81,
+          "pitch_y": 11.81,
+          "threshold": 0.612,
+          "uncertain": 348,
+          "fill": 0.443
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n35/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n35_b1",
+          "box": [
+            150,
+            150,
+            782,
+            840
+          ],
+          "angle": -0.9500000000000055,
+          "rows": 41,
+          "cols": 45,
+          "pitch_x": 14.24,
+          "pitch_y": 14.24,
+          "threshold": 0.604,
+          "uncertain": 253,
+          "fill": 0.376
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n36/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            158,
+            157,
+            805,
+            991
+          ],
+          "angle": -1.5500000000000034,
+          "rows": 106,
+          "cols": 82,
+          "pitch_x": 7.86,
+          "pitch_y": 7.86,
+          "threshold": 0.722,
+          "uncertain": 740,
+          "fill": 0.307
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n37/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n37_b1",
+          "box": [
+            150,
+            163,
+            835,
+            971
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 68,
+          "cols": 57,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.722,
+          "uncertain": 336,
+          "fill": 0.311
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n38/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            150,
+            150,
+            807,
+            990
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 54,
+          "cols": 43,
+          "pitch_x": 15.36,
+          "pitch_y": 15.36,
+          "threshold": 0.765,
+          "uncertain": 343,
+          "fill": 0.404
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n39/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n39_b1",
+          "box": [
+            167,
+            155,
+            855,
+            816
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 44,
+          "cols": 50,
+          "pitch_x": 13.81,
+          "pitch_y": 13.81,
+          "threshold": 0.729,
+          "uncertain": 201,
+          "fill": 0.297
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n40/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            150,
+            233,
+            710,
+            911
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 39,
+          "cols": 43,
+          "pitch_x": 13.08,
+          "pitch_y": 13.08,
+          "threshold": 0.58,
+          "uncertain": 269,
+          "fill": 0.435
+        },
+        {
+          "name": "n40_b2",
+          "box": [
+            150,
+            233,
+            710,
+            911
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 8,
+          "cols": 42,
+          "pitch_x": 13.08,
+          "pitch_y": 13.08,
+          "threshold": 0.58,
+          "uncertain": 80,
+          "fill": 0.342
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n41/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            166,
+            466,
+            640,
+            710
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 17,
+          "cols": 32,
+          "pitch_x": 14.63,
+          "pitch_y": 14.63,
+          "threshold": 0.769,
+          "uncertain": 94,
+          "fill": 0.415
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n42/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            150,
+            150,
+            697,
+            494
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 26,
+          "cols": 48,
+          "pitch_x": 11.34,
+          "pitch_y": 11.34,
+          "threshold": 0.608,
+          "uncertain": 191,
+          "fill": 0.398
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n43/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n43_b1",
+          "box": [
+            172,
+            264,
+            675,
+            794
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 10,
+          "cols": 22,
+          "pitch_x": 22.92,
+          "pitch_y": 22.92,
+          "threshold": 0.765,
+          "uncertain": 55,
+          "fill": 0.618
+        },
+        {
+          "name": "n43_b2",
+          "box": [
+            172,
+            264,
+            675,
+            794
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 12,
+          "cols": 22,
+          "pitch_x": 22.92,
+          "pitch_y": 22.92,
+          "threshold": 0.765,
+          "uncertain": 57,
+          "fill": 0.534
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n44/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            150,
+            255,
+            786,
+            866
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 53,
+          "cols": 96,
+          "pitch_x": 6.57,
+          "pitch_y": 6.57,
+          "threshold": 0.604,
+          "uncertain": 486,
+          "fill": 0.369
+        },
+        {
+          "name": "n44_b2",
+          "box": [
+            150,
+            255,
+            786,
+            866
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 36,
+          "cols": 81,
+          "pitch_x": 6.57,
+          "pitch_y": 6.57,
+          "threshold": 0.604,
+          "uncertain": 232,
+          "fill": 0.312
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n45/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n45_b1",
+          "box": [
+            174,
+            466,
+            507,
+            749
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 48,
+          "cols": 55,
+          "pitch_x": 5.92,
+          "pitch_y": 5.92,
+          "threshold": 0.686,
+          "uncertain": 252,
+          "fill": 0.397
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n46/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            171,
+            288,
+            752,
+            579
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 38,
+          "cols": 75,
+          "pitch_x": 7.77,
+          "pitch_y": 7.77,
+          "threshold": 0.722,
+          "uncertain": 409,
+          "fill": 0.407
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n47/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n47_b1",
+          "box": [
+            150,
+            164,
+            794,
+            883
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 71,
+          "cols": 62,
+          "pitch_x": 10.15,
+          "pitch_y": 10.15,
+          "threshold": 0.69,
+          "uncertain": 548,
+          "fill": 0.436
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n48/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        5100,
+        6601
+      ],
+      "candidates": [
+        {
+          "name": "n48_b1",
+          "box": [
+            600,
+            3340,
+            3150,
+            5746
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 71,
+          "cols": 74,
+          "pitch_x": 33.8,
+          "pitch_y": 33.8,
+          "threshold": 0.482,
+          "uncertain": 176,
+          "fill": 0.412,
+          "grid_id": "vinciolo1588_48_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n49/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n49_b1",
+          "box": [
+            150,
+            150,
+            757,
+            777
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 74,
+          "cols": 72,
+          "pitch_x": 8.47,
+          "pitch_y": 8.47,
+          "threshold": 0.459,
+          "uncertain": 144,
+          "fill": 0.38,
+          "grid_id": "vinciolo1588_49_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n50/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n50_b1",
+          "box": [
+            150,
+            817,
+            778,
+            1427
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 71,
+          "cols": 73,
+          "pitch_x": 8.49,
+          "pitch_y": 8.49,
+          "threshold": 0.471,
+          "uncertain": 138,
+          "fill": 0.39,
+          "grid_id": "vinciolo1588_50_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n51/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n51_b1",
+          "box": [
+            150,
+            160,
+            788,
+            741
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 69,
+          "cols": 75,
+          "pitch_x": 8.44,
+          "pitch_y": 8.44,
+          "threshold": 0.49,
+          "uncertain": 67,
+          "fill": 0.374,
+          "grid_id": "vinciolo1588_51_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n52/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n52_b1",
+          "box": [
+            150,
+            150,
+            811,
+            759
+          ],
+          "angle": -0.7500000000000062,
+          "rows": 77,
+          "cols": 82,
+          "pitch_x": 7.96,
+          "pitch_y": 7.96,
+          "threshold": 0.435,
+          "uncertain": 552,
+          "fill": 0.428,
+          "grid_id": "vinciolo1588_52_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n53/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n53_b1",
+          "box": [
+            150,
+            825,
+            803,
+            1435
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 65,
+          "cols": 70,
+          "pitch_x": 9.53,
+          "pitch_y": 9.53,
+          "threshold": 0.431,
+          "uncertain": 698,
+          "fill": 0.379,
+          "grid_id": "vinciolo1588_53_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n54/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n54_b1",
+          "box": [
+            150,
+            818,
+            802,
+            1422
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 73,
+          "cols": 78,
+          "pitch_x": 8.21,
+          "pitch_y": 8.21,
+          "threshold": 0.439,
+          "uncertain": 948,
+          "fill": 0.46,
+          "grid_id": "vinciolo1588_54_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n55/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n55_b1",
+          "box": [
+            150,
+            816,
+            798,
+            1418
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 75,
+          "cols": 80,
+          "pitch_x": 8.18,
+          "pitch_y": 8.18,
+          "threshold": 0.439,
+          "uncertain": 920,
+          "fill": 0.41,
+          "grid_id": "vinciolo1588_55_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n56/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            150,
+            150,
+            811,
+            769
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 71,
+          "cols": 73,
+          "pitch_x": 9.05,
+          "pitch_y": 9.05,
+          "threshold": 0.384,
+          "uncertain": 472,
+          "fill": 0.484,
+          "grid_id": "vinciolo1588_56_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n57/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n57_b1",
+          "box": [
+            150,
+            150,
+            799,
+            754
+          ],
+          "angle": 0.7999999999999883,
+          "rows": 93,
+          "cols": 101,
+          "pitch_x": 6.39,
+          "pitch_y": 6.39,
+          "threshold": 0.439,
+          "uncertain": 1202,
+          "fill": 0.463,
+          "grid_id": "vinciolo1588_57_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n58/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n58_b1",
+          "box": [
+            150,
+            810,
+            708,
+            1390
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 47,
+          "cols": 47,
+          "pitch_x": 12.33,
+          "pitch_y": 12.33,
+          "threshold": 0.345,
+          "uncertain": 8,
+          "fill": 0.45,
+          "grid_id": "vinciolo1588_58_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n59/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n59_b1",
+          "box": [
+            150,
+            806,
+            722,
+            1397
+          ],
+          "angle": -0.250000000000008,
+          "rows": 48,
+          "cols": 49,
+          "pitch_x": 12.26,
+          "pitch_y": 12.26,
+          "threshold": 0.29,
+          "uncertain": 38,
+          "fill": 0.412,
+          "grid_id": "vinciolo1588_59_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n60/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n60_b1",
+          "box": [
+            150,
+            150,
+            751,
+            741
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 44,
+          "cols": 84,
+          "pitch_x": 7.23,
+          "pitch_y": 7.23,
+          "threshold": 0.447,
+          "uncertain": 497,
+          "fill": 0.52,
+          "grid_id": "vinciolo1588_60_p1"
+        },
+        {
+          "name": "n60_b2",
+          "box": [
+            150,
+            150,
+            751,
+            741
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 31,
+          "cols": 78,
+          "pitch_x": 7.23,
+          "pitch_y": 7.23,
+          "threshold": 0.447,
+          "uncertain": 222,
+          "fill": 0.49,
+          "grid_id": "vinciolo1588_60_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n61/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n61_b1",
+          "box": [
+            150,
+            150,
+            1115,
+            739
+          ],
+          "angle": 1.3499999999999863,
+          "rows": 62,
+          "cols": 103,
+          "pitch_x": 9.4,
+          "pitch_y": 9.4,
+          "threshold": 0.541,
+          "uncertain": 1054,
+          "fill": 0.373,
+          "grid_id": "vinciolo1588_61_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n62/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n62_b1",
+          "box": [
+            150,
+            675,
+            747,
+            1311
+          ],
+          "angle": -0.250000000000008,
+          "rows": 75,
+          "cols": 70,
+          "pitch_x": 8.59,
+          "pitch_y": 8.59,
+          "threshold": 0.427,
+          "uncertain": 39,
+          "fill": 0.455,
+          "grid_id": "vinciolo1588_62_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n63/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n63_b1",
+          "box": [
+            150,
+            150,
+            766,
+            804
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 71,
+          "cols": 71,
+          "pitch_x": 8.56,
+          "pitch_y": 8.56,
+          "threshold": 0.455,
+          "uncertain": 163,
+          "fill": 0.386,
+          "grid_id": "vinciolo1588_63_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n64/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            150,
+            150,
+            766,
+            806
+          ],
+          "angle": 1.149999999999987,
+          "rows": 65,
+          "cols": 72,
+          "pitch_x": 8.47,
+          "pitch_y": 8.47,
+          "threshold": 0.431,
+          "uncertain": 117,
+          "fill": 0.387,
+          "grid_id": "vinciolo1588_64_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n65/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n65_b1",
+          "box": [
+            150,
+            150,
+            761,
+            806
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 71,
+          "cols": 71,
+          "pitch_x": 8.64,
+          "pitch_y": 8.64,
+          "threshold": 0.431,
+          "uncertain": 89,
+          "fill": 0.36,
+          "grid_id": "vinciolo1588_65_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n66/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n66_b1",
+          "box": [
+            150,
+            150,
+            769,
+            828
+          ],
+          "angle": 0.599999999999989,
+          "rows": 71,
+          "cols": 72,
+          "pitch_x": 8.58,
+          "pitch_y": 8.58,
+          "threshold": 0.424,
+          "uncertain": 76,
+          "fill": 0.462,
+          "grid_id": "vinciolo1588_66_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n67/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n67_b1",
+          "box": [
+            150,
+            150,
+            768,
+            810
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 71,
+          "cols": 72,
+          "pitch_x": 8.57,
+          "pitch_y": 8.57,
+          "threshold": 0.443,
+          "uncertain": 75,
+          "fill": 0.415,
+          "grid_id": "vinciolo1588_67_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n68/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n68_b1",
+          "box": [
+            150,
+            150,
+            754,
+            811
+          ],
+          "angle": 1.149999999999987,
+          "rows": 69,
+          "cols": 71,
+          "pitch_x": 8.52,
+          "pitch_y": 8.52,
+          "threshold": 0.455,
+          "uncertain": 109,
+          "fill": 0.38,
+          "grid_id": "vinciolo1588_68_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n69/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n69_b1",
+          "box": [
+            150,
+            150,
+            760,
+            811
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 72,
+          "cols": 72,
+          "pitch_x": 8.54,
+          "pitch_y": 8.54,
+          "threshold": 0.447,
+          "uncertain": 201,
+          "fill": 0.431,
+          "grid_id": "vinciolo1588_69_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n70/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n70_b1",
+          "box": [
+            150,
+            150,
+            763,
+            822
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 72,
+          "cols": 71,
+          "pitch_x": 8.61,
+          "pitch_y": 8.61,
+          "threshold": 0.467,
+          "uncertain": 373,
+          "fill": 0.357,
+          "grid_id": "vinciolo1588_70_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n71/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n71_b1",
+          "box": [
+            150,
+            150,
+            771,
+            803
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 71,
+          "cols": 72,
+          "pitch_x": 8.49,
+          "pitch_y": 8.49,
+          "threshold": 0.467,
+          "uncertain": 118,
+          "fill": 0.426,
+          "grid_id": "vinciolo1588_71_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n72/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n72_b1",
+          "box": [
+            150,
+            840,
+            771,
+            1476
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 66,
+          "cols": 74,
+          "pitch_x": 8.41,
+          "pitch_y": 8.41,
+          "threshold": 0.416,
+          "uncertain": 164,
+          "fill": 0.354,
+          "grid_id": "vinciolo1588_72_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n73/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n73_b1",
+          "box": [
+            150,
+            150,
+            772,
+            769
+          ],
+          "angle": 1.2999999999999865,
+          "rows": 62,
+          "cols": 73,
+          "pitch_x": 8.6,
+          "pitch_y": 8.6,
+          "threshold": 0.443,
+          "uncertain": 83,
+          "fill": 0.399,
+          "grid_id": "vinciolo1588_73_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n74/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n74_b1",
+          "box": [
+            150,
+            150,
+            783,
+            808
+          ],
+          "angle": 1.0499999999999874,
+          "rows": 69,
+          "cols": 73,
+          "pitch_x": 8.55,
+          "pitch_y": 8.55,
+          "threshold": 0.431,
+          "uncertain": 49,
+          "fill": 0.398,
+          "grid_id": "vinciolo1588_74_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n75/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n75_b1",
+          "box": [
+            150,
+            150,
+            774,
+            833
+          ],
+          "angle": 0.599999999999989,
+          "rows": 4,
+          "cols": 73,
+          "pitch_x": 8.42,
+          "pitch_y": 8.42,
+          "threshold": 0.424,
+          "uncertain": 43,
+          "fill": 0.558,
+          "grid_id": "vinciolo1588_75_p1"
+        },
+        {
+          "name": "n75_b2",
+          "box": [
+            150,
+            150,
+            774,
+            833
+          ],
+          "angle": 0.599999999999989,
+          "rows": 72,
+          "cols": 73,
+          "pitch_x": 8.42,
+          "pitch_y": 8.42,
+          "threshold": 0.424,
+          "uncertain": 104,
+          "fill": 0.444,
+          "grid_id": "vinciolo1588_75_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n76/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n76_b1",
+          "box": [
+            150,
+            150,
+            761,
+            838
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 70,
+          "cols": 73,
+          "pitch_x": 8.48,
+          "pitch_y": 8.48,
+          "threshold": 0.443,
+          "uncertain": 166,
+          "fill": 0.465,
+          "grid_id": "vinciolo1588_76_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n77",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n77/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n77_b1",
+          "box": [
+            150,
+            150,
+            771,
+            821
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 71,
+          "cols": 74,
+          "pitch_x": 8.43,
+          "pitch_y": 8.43,
+          "threshold": 0.451,
+          "uncertain": 188,
+          "fill": 0.436,
+          "grid_id": "vinciolo1588_77_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n78",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n78/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n78_b1",
+          "box": [
+            150,
+            150,
+            769,
+            840
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 6,
+          "cols": 62,
+          "pitch_x": 8.46,
+          "pitch_y": 8.46,
+          "threshold": 0.431,
+          "uncertain": 61,
+          "fill": 0.694,
+          "grid_id": "vinciolo1588_78_p1"
+        },
+        {
+          "name": "n78_b2",
+          "box": [
+            150,
+            150,
+            769,
+            840
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 71,
+          "cols": 73,
+          "pitch_x": 8.46,
+          "pitch_y": 8.46,
+          "threshold": 0.431,
+          "uncertain": 74,
+          "fill": 0.537,
+          "grid_id": "vinciolo1588_78_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n79",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n79/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n79_b1",
+          "box": [
+            204,
+            122,
+            1139,
+            490
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 14,
+          "cols": 36,
+          "pitch_x": 26.59,
+          "pitch_y": 26.59,
+          "threshold": 0.816,
+          "uncertain": 92,
+          "fill": 0.659
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    }
+  ]
+}
