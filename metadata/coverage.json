@@ -1380,7 +1380,43 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "48_top_sheet",
+          "angle": 0.1999999999999904,
+          "rows": 70,
+          "cols": 74,
+          "pitch_x": 17.15,
+          "pitch_y": 17.15,
+          "threshold": 0.486,
+          "uncertain": 149,
+          "fill": 0.4,
+          "grid_id": "vinciolo1588_48_p2",
+          "panel": "Upper panel",
+          "panel_box": [
+            314,
+            325,
+            1582,
+            1516
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1268,
+            1191
+          ]
+        }
+      ]
     },
     {
       "page": "n49",
@@ -1412,7 +1448,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "The lower region shows the same design as the upper region of n50 in the colour reproduction. Retained as an alternate witness."
     },
     {
       "page": "n50",
@@ -1444,7 +1481,77 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "50_top_upper_sheet",
+          "angle": -0.9500000000000055,
+          "rows": 35,
+          "cols": 73,
+          "pitch_x": 17.11,
+          "pitch_y": 17.11,
+          "threshold": 0.486,
+          "uncertain": 18,
+          "fill": 0.463,
+          "grid_id": "vinciolo1588_50_p2",
+          "panel": "Upper band of upper panel",
+          "panel_box": [
+            300,
+            300,
+            1557,
+            886
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1257,
+            586
+          ]
+        },
+        {
+          "name": "50_top_lower_sheet",
+          "angle": -0.4500000000000073,
+          "rows": 36,
+          "cols": 74,
+          "pitch_x": 17.02,
+          "pitch_y": 17.02,
+          "threshold": 0.498,
+          "uncertain": 39,
+          "fill": 0.449,
+          "grid_id": "vinciolo1588_50_p3",
+          "panel": "Lower band of upper panel",
+          "panel_box": [
+            300,
+            894,
+            1557,
+            1502
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1257,
+            608
+          ]
+        }
+      ]
     },
     {
       "page": "n51",
@@ -1476,7 +1583,43 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "51_bottom_sheet",
+          "angle": -8.881784197001252e-15,
+          "rows": 70,
+          "cols": 73,
+          "pitch_x": 16.68,
+          "pitch_y": 16.68,
+          "threshold": 0.502,
+          "uncertain": 173,
+          "fill": 0.366,
+          "grid_id": "vinciolo1588_51_p2",
+          "panel": "Lower panel, including side bands",
+          "panel_box": [
+            300,
+            1612,
+            1549,
+            2784
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1249,
+            1172
+          ]
+        }
+      ]
     },
     {
       "page": "n52",
@@ -1508,7 +1651,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Lower panel with fine linework over a ruled ground. Review its conversion to counted cells."
     },
     {
       "page": "n53",
@@ -1540,7 +1684,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Upper panel with fine linework over a ruled ground. Review its conversion to counted cells."
     },
     {
       "page": "n54",
@@ -1572,7 +1717,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Upper panel with fine linework over a ruled ground. Review its conversion to counted cells."
     },
     {
       "page": "n55",
@@ -1604,7 +1750,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Upper panel with fine linework over a ruled ground. Review its conversion to counted cells."
     },
     {
       "page": "n56",
@@ -1636,7 +1783,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Lower panel has four distinct designs with mixed marks. Binary pilot readings need review before publication."
     },
     {
       "page": "n57",
@@ -1668,7 +1816,43 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "57_bottom_sheet",
+          "angle": -1.0000000000000053,
+          "rows": 45,
+          "cols": 46,
+          "pitch_x": 24.81,
+          "pitch_y": 24.81,
+          "threshold": 0.42,
+          "uncertain": 20,
+          "fill": 0.385,
+          "grid_id": "vinciolo1588_57_p2",
+          "panel": "Lower panel",
+          "panel_box": [
+            300,
+            1628,
+            1436,
+            2704
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1136,
+            1076
+          ]
+        }
+      ]
     },
     {
       "page": "n58",
@@ -1700,7 +1884,43 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "58_top_sheet",
+          "angle": 0.599999999999989,
+          "rows": 49,
+          "cols": 44,
+          "pitch_x": 24.62,
+          "pitch_y": 24.62,
+          "threshold": 0.486,
+          "uncertain": 30,
+          "fill": 0.397,
+          "grid_id": "vinciolo1588_58_p2",
+          "panel": "Upper panel",
+          "panel_box": [
+            300,
+            300,
+            1342,
+            1491
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1042,
+            1191
+          ]
+        }
+      ]
     },
     {
       "page": "n59",
@@ -1732,7 +1952,43 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "59_top_sheet",
+          "angle": 0.7999999999999883,
+          "rows": 48,
+          "cols": 45,
+          "pitch_x": 24.6,
+          "pitch_y": 24.6,
+          "threshold": 0.486,
+          "uncertain": 34,
+          "fill": 0.448,
+          "grid_id": "vinciolo1588_59_p2",
+          "panel": "Upper panel",
+          "panel_box": [
+            300,
+            300,
+            1373,
+            1483
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1073,
+            1183
+          ]
+        }
+      ]
     },
     {
       "page": "n60",
@@ -1782,7 +2038,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Lower panel contains varied grid marks and several adjacent designs. Review segmentation and marks."
     },
     {
       "page": "n61",
@@ -1814,7 +2071,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "The extra lower region has diagonal ruling. The upper part may also contain multiple designs."
     },
     {
       "page": "n62",
@@ -1846,7 +2104,44 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "62_top_sheet",
+          "angle": -8.881784197001252e-15,
+          "rows": 40,
+          "cols": 53,
+          "pitch_x": 23.68,
+          "pitch_y": 23.68,
+          "threshold": 0.514,
+          "uncertain": 43,
+          "fill": 0.419,
+          "grid_id": "vinciolo1588_62_p2",
+          "panel": "Upper panel",
+          "panel_box": [
+            300,
+            300,
+            1623,
+            1213
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1323,
+            913
+          ]
+        }
+      ],
+      "panel_review": "Two separate panels. The initial p1 reading covers the lower panel. The region pass adds p2 for the upper panel."
     },
     {
       "page": "n63",
@@ -2070,7 +2365,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Review borders and smaller designs within the published plate-level reading."
     },
     {
       "page": "n70",
@@ -2102,7 +2398,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Review segmentation within the published plate-level reading, including the framed design."
     },
     {
       "page": "n71",
@@ -2134,7 +2431,8 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_review": "Review whether the plate-level grid should be separated into individual bands."
     },
     {
       "page": "n72",
@@ -2166,7 +2464,77 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "name": "72_top_upper_sheet",
+          "angle": -8.881784197001252e-15,
+          "rows": 32,
+          "cols": 73,
+          "pitch_x": 17.37,
+          "pitch_y": 17.37,
+          "threshold": 0.447,
+          "uncertain": 115,
+          "fill": 0.432,
+          "grid_id": "vinciolo1588_72_p2",
+          "panel": "Upper band of upper panel",
+          "panel_box": [
+            300,
+            415,
+            1565,
+            966
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1265,
+            551
+          ]
+        },
+        {
+          "name": "72_top_lower_sheet",
+          "angle": 0.4499999999999895,
+          "rows": 33,
+          "cols": 74,
+          "pitch_x": 17.16,
+          "pitch_y": 17.16,
+          "threshold": 0.439,
+          "uncertain": 43,
+          "fill": 0.4,
+          "grid_id": "vinciolo1588_72_p3",
+          "panel": "Lower band of upper panel",
+          "panel_box": [
+            300,
+            966,
+            1565,
+            1540
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af",
+          "panel_local_box": [
+            0,
+            0,
+            1265,
+            574
+          ]
+        }
+      ]
     },
     {
       "page": "n73",

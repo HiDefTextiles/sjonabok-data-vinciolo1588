@@ -1,20 +1,28 @@
 name,book,plate,image,layout,rows,cols,uncertain,status
 vinciolo1588_48_p1,vinciolo1588,n48,n48,woodcut,71,74,176,draft counted-grid candidate
+vinciolo1588_48_p2,vinciolo1588,n48,n48,woodcut,70,74,149,draft · Upper panel
 vinciolo1588_49_p1,vinciolo1588,n49,n49,woodcut,74,72,144,draft counted-grid candidate
 vinciolo1588_50_p1,vinciolo1588,n50,n50,woodcut,71,73,138,draft counted-grid candidate
+vinciolo1588_50_p2,vinciolo1588,n50,n50,woodcut,35,73,18,draft · Upper band of upper panel
+vinciolo1588_50_p3,vinciolo1588,n50,n50,woodcut,36,74,39,draft · Lower band of upper panel
 vinciolo1588_51_p1,vinciolo1588,n51,n51,woodcut,69,75,67,draft counted-grid candidate
+vinciolo1588_51_p2,vinciolo1588,n51,n51,woodcut,70,73,173,"draft · Lower panel, including side bands"
 vinciolo1588_52_p1,vinciolo1588,n52,n52,woodcut,77,82,552,draft counted-grid candidate
 vinciolo1588_53_p1,vinciolo1588,n53,n53,woodcut,65,70,698,draft counted-grid candidate
 vinciolo1588_54_p1,vinciolo1588,n54,n54,woodcut,73,78,948,draft counted-grid candidate
 vinciolo1588_55_p1,vinciolo1588,n55,n55,woodcut,75,80,920,draft counted-grid candidate
 vinciolo1588_56_p1,vinciolo1588,n56,n56,woodcut,71,73,472,draft counted-grid candidate
 vinciolo1588_57_p1,vinciolo1588,n57,n57,woodcut,93,101,1202,draft counted-grid candidate
+vinciolo1588_57_p2,vinciolo1588,n57,n57,woodcut,45,46,20,draft · Lower panel
 vinciolo1588_58_p1,vinciolo1588,n58,n58,woodcut,47,47,8,draft counted-grid candidate
+vinciolo1588_58_p2,vinciolo1588,n58,n58,woodcut,49,44,30,draft · Upper panel
 vinciolo1588_59_p1,vinciolo1588,n59,n59,woodcut,48,49,38,draft counted-grid candidate
+vinciolo1588_59_p2,vinciolo1588,n59,n59,woodcut,48,45,34,draft · Upper panel
 vinciolo1588_60_p1,vinciolo1588,n60,n60,woodcut,44,84,497,draft counted-grid candidate
 vinciolo1588_60_p2,vinciolo1588,n60,n60,woodcut,31,78,222,draft counted-grid candidate
 vinciolo1588_61_p1,vinciolo1588,n61,n61,woodcut,62,103,1054,draft counted-grid candidate
 vinciolo1588_62_p1,vinciolo1588,n62,n62,woodcut,75,70,39,draft counted-grid candidate
+vinciolo1588_62_p2,vinciolo1588,n62,n62,woodcut,40,53,43,draft · Upper panel
 vinciolo1588_63_p1,vinciolo1588,n63,n63,woodcut,71,71,163,draft counted-grid candidate
 vinciolo1588_64_p1,vinciolo1588,n64,n64,woodcut,65,72,117,draft counted-grid candidate
 vinciolo1588_65_p1,vinciolo1588,n65,n65,woodcut,71,71,89,draft counted-grid candidate
@@ -25,6 +33,8 @@ vinciolo1588_69_p1,vinciolo1588,n69,n69,woodcut,72,72,201,draft counted-grid can
 vinciolo1588_70_p1,vinciolo1588,n70,n70,woodcut,72,71,373,draft counted-grid candidate
 vinciolo1588_71_p1,vinciolo1588,n71,n71,woodcut,71,72,118,draft counted-grid candidate
 vinciolo1588_72_p1,vinciolo1588,n72,n72,woodcut,66,74,164,draft counted-grid candidate
+vinciolo1588_72_p2,vinciolo1588,n72,n72,woodcut,32,73,115,draft · Upper band of upper panel
+vinciolo1588_72_p3,vinciolo1588,n72,n72,woodcut,33,74,43,draft · Lower band of upper panel
 vinciolo1588_73_p1,vinciolo1588,n73,n73,woodcut,62,73,83,draft counted-grid candidate
 vinciolo1588_74_p1,vinciolo1588,n74,n74,woodcut,69,73,49,draft counted-grid candidate
 vinciolo1588_75_p1,vinciolo1588,n75,n75,woodcut,4,73,43,draft counted-grid candidate

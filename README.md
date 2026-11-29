@@ -1,6 +1,6 @@
 # Les Singuliers et Nouveaux Portraicts... (1588)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1588/) contains 34 draft grids from 31 pages. The first-pass report covers all 80 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1588/) contains 44 draft grids from 31 pages. The first-pass report covers all 80 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Federico de Vinciolo designed the patterns. Part I is reticella. The first pass targets the part II counted net embroidery. The Archive scan sometimes includes several originals on one scan page.
 
@@ -38,3 +38,8 @@ such as verso, upper and lower. The witness file records scan pages and panels
 already located. Omit `--edition` to list the index's other edition references.
 A candidate folio or a located panel still needs a corresponding TXT grid
 before it can be listed as a pair in `books/comparisons.csv`.
+
+The panel review added separate TXT readings from visible counted regions on
+n48, n50, n51, n57–n59, n62 and n72. The [coverage ledger](metadata/coverage.json)
+records panel bounds and reader settings, along with sections that need further
+segmentation or mark review. On n62, p1 is the lower panel and p2 is the upper panel.
