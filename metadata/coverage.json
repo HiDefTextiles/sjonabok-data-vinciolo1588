@@ -1618,6 +1618,50 @@
             1249,
             1172
           ]
+        },
+        {
+          "grid_id": "vinciolo1588_51_p3",
+          "panel": "Lower panel, central motif",
+          "rows": 70,
+          "cols": 53,
+          "uncertain": 141,
+          "panel_box": [
+            426,
+            1593,
+            1338,
+            2790
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af"
+        },
+        {
+          "grid_id": "vinciolo1588_51_p4",
+          "panel": "Upper panel, central motif",
+          "rows": 69,
+          "cols": 56,
+          "uncertain": 39,
+          "panel_box": [
+            421,
+            318,
+            1382,
+            1485
+          ],
+          "source_dimensions": [
+            2550,
+            3301
+          ],
+          "request_scale": 2,
+          "reader_options": {
+            "whole_sheet": true
+          },
+          "toolkit_revision": "a32c5a6e65f33bf9e61cc6a62b550847b47d88af"
         }
       ]
     },

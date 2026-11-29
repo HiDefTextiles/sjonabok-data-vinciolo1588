@@ -15,7 +15,7 @@
     "record_url": "https://www.metmuseum.org/art/collection/search/358422",
     "rights": "Public-domain designs. Met Open Access source images (CC0).",
     "kind": "printed pattern book (woodcut)",
-    "status": "First pass · 44 draft grids",
+    "status": "First pass · 46 draft grids",
     "work_group": "vinciolo-singuliers",
     "notes": "Federico de Vinciolo designed the patterns. Part I is reticella. The first pass targets the part II counted net embroidery. The Archive scan sometimes includes several originals on one scan page."
   },
@@ -34,14 +34,14 @@
       "url": "https://archive.org/details/Vinciolo36Years3",
       "year": 2016,
       "role": "secondary chart reference",
-      "scope": "Helen Hough with James G. Collins and Amber Houghstow. The CEPR publication re-charts designs from editions dated 1587–1623 and indexes their folios. This gallery compares chart A06 with the scan of the 1588 Met copy.",
+      "scope": "Helen Hough with James G. Collins and Amber Houghstow. The 2016 CEPR publication re-charts designs from editions dated 1587–1623 and indexes their folios. The gallery compares A03, A04, A05, A06 and RC04 with the scan of the 1588 Met copy.",
       "source_type": "Chart reconstruction"
     },
     {
       "title": "Vinciolo’s Lace",
       "url": "https://guillochon.github.io/vinciolo-lace/",
       "role": "related edition comparator",
-      "scope": "Computational reconstructions from the 1603 Secondes Oeuvres. Listed as a related source. This gallery’s A06 pair uses Vinciolo—36 Years.",
+      "scope": "Computational reconstructions from the 1603 Secondes Oeuvres, listed for related-edition comparison. The gallery’s current pairs use Vinciolo—36 Years.",
       "source_type": "Related-edition reconstruction"
     },
     {
