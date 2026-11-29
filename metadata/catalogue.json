@@ -34,13 +34,15 @@
       "url": "https://archive.org/details/Vinciolo36Years3",
       "year": 2016,
       "role": "secondary chart reference",
-      "scope": "Comparative charts and edition/page tables. The bibliography cites the exact 1588 Met copy, accession 18.68(1–93)."
+      "scope": "Helen Hough with James G. Collins and Amber Houghstow. The CEPR publication re-charts designs from editions dated 1587–1623 and indexes their folios. This gallery compares chart A06 with the scan of the 1588 Met copy.",
+      "source_type": "Chart reconstruction"
     },
     {
       "title": "Vinciolo’s Lace",
       "url": "https://guillochon.github.io/vinciolo-lace/",
       "role": "related edition comparator",
-      "scope": "Computational grid reconstructions of 19 panels from the 1603 Secondes Oeuvres. Individual links to the 1588 motifs need comparison."
+      "scope": "Computational reconstructions from the 1603 Secondes Oeuvres. Listed as a related source. This gallery’s A06 pair uses Vinciolo—36 Years.",
+      "source_type": "Related-edition reconstruction"
     },
     {
       "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
@@ -58,5 +60,12 @@
       "url": "https://archive.org/details/Vinciolo1588SinguliersMET",
       "role": "exact source scan"
     }
-  ]
+  ],
+  "gallery_source": {
+    "source_type": "Original edition scan",
+    "year": 1588,
+    "title": "Met copy of Les Singuliers et Nouveaux Portraicts",
+    "url": "https://archive.org/details/Vinciolo1588SinguliersMET",
+    "scope": "The scan of the Met’s 1588 Paris edition is the source of the first-pass grids."
+  }
 }
