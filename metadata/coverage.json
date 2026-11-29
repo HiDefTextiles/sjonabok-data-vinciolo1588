@@ -1895,6 +1895,20 @@
             1136,
             1076
           ]
+        },
+        {
+          "grid_id": "vinciolo1588_57_p3",
+          "panel": "M11 motif",
+          "derived_from": "vinciolo1588_57_p2.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            0,
+            1,
+            45,
+            44
+          ],
+          "rows": 43,
+          "cols": 45
         }
       ]
     },
@@ -2031,6 +2045,20 @@
             1073,
             1183
           ]
+        },
+        {
+          "grid_id": "vinciolo1588_59_p3",
+          "panel": "S16 motif",
+          "derived_from": "vinciolo1588_59_p1.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            2,
+            0,
+            47,
+            45
+          ],
+          "rows": 45,
+          "cols": 45
         }
       ]
     },
@@ -2249,7 +2277,23 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_64_p2",
+          "panel": "S08 motif",
+          "derived_from": "vinciolo1588_64_p1.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            4,
+            0,
+            69,
+            65
+          ],
+          "rows": 65,
+          "cols": 65
+        }
+      ]
     },
     {
       "page": "n65",
@@ -2329,7 +2373,23 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_66_p2",
+          "panel": "S17 motif",
+          "derived_from": "vinciolo1588_66_p1.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            13,
+            13,
+            58,
+            58
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n67",
@@ -2409,7 +2469,23 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_68_p2",
+          "panel": "S07 motif",
+          "derived_from": "vinciolo1588_68_p1.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            2,
+            0,
+            69,
+            67
+          ],
+          "rows": 67,
+          "cols": 67
+        }
+      ]
     },
     {
       "page": "n69",
@@ -2638,6 +2714,20 @@
             1265,
             574
           ]
+        },
+        {
+          "grid_id": "vinciolo1588_72_p4",
+          "panel": "RC14 motif",
+          "derived_from": "vinciolo1588_72_p3.txt",
+          "source_grid_revision": "b6bc38e5598c4abdff57c4aa732c6bf7b99ee562",
+          "source_cell_box": [
+            1,
+            3,
+            72,
+            32
+          ],
+          "rows": 29,
+          "cols": 71
         }
       ]
     },
