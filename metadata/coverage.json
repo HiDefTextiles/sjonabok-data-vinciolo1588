@@ -2281,7 +2281,23 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_65_p2",
+          "panel": "S13 centre",
+          "derived_from": "vinciolo1588_65_p1.txt",
+          "source_grid_revision": "30c53e55ca8c62bddfbc1ef7a70a428472d13a87",
+          "source_cell_box": [
+            13,
+            13,
+            58,
+            58
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n66",
@@ -2345,7 +2361,23 @@
         }
       ],
       "status": "first-pass grid available",
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_67_p2",
+          "panel": "S12 centre",
+          "derived_from": "vinciolo1588_67_p1.txt",
+          "source_grid_revision": "30c53e55ca8c62bddfbc1ef7a70a428472d13a87",
+          "source_cell_box": [
+            12,
+            12,
+            59,
+            59
+          ],
+          "rows": 47,
+          "cols": 47
+        }
+      ]
     },
     {
       "page": "n68",
