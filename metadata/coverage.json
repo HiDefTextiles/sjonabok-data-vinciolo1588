@@ -2340,6 +2340,20 @@
           ],
           "rows": 45,
           "cols": 45
+        },
+        {
+          "grid_id": "vinciolo1588_65_p3",
+          "panel": "S11 motif",
+          "scan_url": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n65/mode/1up",
+          "source_cell_box": [
+            13,
+            13,
+            58,
+            58
+          ],
+          "rows": 45,
+          "cols": 45,
+          "derived_from": "vinciolo1588_65_p1.txt"
         }
       ]
     },
@@ -2388,6 +2402,20 @@
           ],
           "rows": 45,
           "cols": 45
+        },
+        {
+          "grid_id": "vinciolo1588_66_p3",
+          "panel": "S15 motif",
+          "scan_url": "https://archive.org/details/Vinciolo1588SinguliersMET/page/n66/mode/1up",
+          "source_cell_box": [
+            13,
+            13,
+            58,
+            58
+          ],
+          "rows": 45,
+          "cols": 45,
+          "derived_from": "vinciolo1588_66_p1.txt"
         }
       ]
     },
