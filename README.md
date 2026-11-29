@@ -46,4 +46,6 @@ segmentation or mark review. On n62, p1 is the lower panel and p2 is the upper p
 
 The side-by-side gallery compares five visually matched charts from the 2016
 *Vinciolo—36 Years* reconstruction. A03 and A04 use motif-specific crops of n51.
-A05 and RC04 are shown without cell overlays pending closer alignment.
+A05 and RC04 use provisional two-section overlays. A05 changes offset after
+row 22 and RC04 after row 13. The original rulings still need checking at
+those boundaries.
