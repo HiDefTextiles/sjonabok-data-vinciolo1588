@@ -23,3 +23,18 @@ the packed-grid reader with one stray caption cell cleared.
 The gallery overlay uses a provisional one-column alignment, based on the
 best overlap between the two grids. It highlights extra and missed filled
 cells within the shared area. The modern TXT remains a draft reference.
+
+## Use the edition index to find candidate matches
+
+With PyMuPDF installed and a local copy of the 2016 PDF, run:
+
+```sh
+python sjonabok/books/vinciolo_index.py Vinciolo36Years3.pdf \
+  --edition '1588 MET' --witnesses books/vinciolo36_witnesses.csv
+```
+
+The output maps chart IDs to historical folio references, keeping qualifiers
+such as verso, upper and lower. The witness file records scan pages and panels
+already located. Omit `--edition` to list the index's other edition references.
+A candidate folio or a located panel still needs a corresponding TXT grid
+before it can be listed as a pair in `books/comparisons.csv`.
