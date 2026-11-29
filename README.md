@@ -9,3 +9,13 @@ Federico de Vinciolo designed the patterns. Part I is reticella. The first pass 
 We read the [Internet Archive scan](https://archive.org/details/Vinciolo1588SinguliersMET) through its page download endpoint, generally requesting scale 4. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/HiDefTextiles/Sjonabok/tree/6b4f3183406563617712e04dfdfea71b070d9821/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
 
 Public-domain designs. Met Open Access source images (CC0). [Holding institution record](https://www.metmuseum.org/art/collection/search/358422).
+
+## A06 comparison
+
+The gallery pairs the first-pass reading of Archive page n74 with the TXT
+transcription of chart A06 from *Vinciolo—36 Years* (printed page 10). The
+[edition index](https://archive.org/details/Vinciolo36Years3/page/n63/mode/1up)
+identifies this chart as folio R iii j of the Met's 1588 copy. The horse, rider
+and border agree visually. The two readings have different grid dimensions
+and have yet to be aligned and checked cell by cell. The reference TXT uses
+the packed-grid reader with one stray caption cell cleared.
