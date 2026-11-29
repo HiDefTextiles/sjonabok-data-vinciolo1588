@@ -1,2 +1,2 @@
-chart,scan_url,reference_url,reference_grid,reference_chart,original_folio,index_url
-vinciolo1588_74_p1,https://archive.org/details/Vinciolo1588SinguliersMET/page/n74/mode/1up,https://archive.org/details/Vinciolo36Years3/page/n15/mode/1up,vinciolo36-a06.txt,A06,R iii j,https://archive.org/details/Vinciolo36Years3/page/n63/mode/1up
+chart,scan_url,reference_url,reference_grid,reference_chart,original_folio,index_url,reference_dx,reference_dy
+vinciolo1588_74_p1,https://archive.org/details/Vinciolo1588SinguliersMET/page/n74/mode/1up,https://archive.org/details/Vinciolo36Years3/page/n15/mode/1up,vinciolo36-a06.txt,A06,R iii j,https://archive.org/details/Vinciolo36Years3/page/n63/mode/1up,1,0

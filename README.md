@@ -19,3 +19,7 @@ identifies this chart as folio R iii j of the Met's 1588 copy. The horse, rider
 and border agree visually. The two readings have different grid dimensions
 and have yet to be aligned and checked cell by cell. The reference TXT uses
 the packed-grid reader with one stray caption cell cleared.
+
+The gallery overlay uses a provisional one-column alignment, based on the
+best overlap between the two grids. It highlights extra and missed filled
+cells within the shared area. The modern TXT remains a draft reference.
