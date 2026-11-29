@@ -2471,12 +2471,41 @@
           "threshold": 0.467,
           "uncertain": 118,
           "fill": 0.426,
-          "grid_id": "vinciolo1588_71_p1"
+          "superseded_by": [
+            "vinciolo1588_71_p1",
+            "vinciolo1588_71_p2"
+          ]
         }
       ],
       "status": "first-pass grid available",
       "selection": "design page",
-      "panel_review": "Review whether the plate-level grid should be separated into individual bands."
+      "panel_review": "Split the plate-level reading at three blank rows between the two counted bands.",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1588_71_p1",
+          "panel": "Upper band",
+          "rows": 39,
+          "cols": 72,
+          "source_row_range": [
+            0,
+            39
+          ],
+          "derived_from": "vinciolo1588_71_p1.txt",
+          "source_grid_revision": "df3035ed35f67128c65997c3179fd1647f0064fa"
+        },
+        {
+          "grid_id": "vinciolo1588_71_p2",
+          "panel": "Lower band",
+          "rows": 29,
+          "cols": 72,
+          "source_row_range": [
+            42,
+            71
+          ],
+          "derived_from": "vinciolo1588_71_p1.txt",
+          "source_grid_revision": "df3035ed35f67128c65997c3179fd1647f0064fa"
+        }
+      ]
     },
     {
       "page": "n72",
