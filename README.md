@@ -65,3 +65,14 @@ records its zero-based cell bounds on the original grid. M11 is a visual
 match with no verified edition folio. The P06 and RC14 comparisons show
 both grids without a difference overlay pending closer alignment. The
 comparison table records review scores and the extracted PDF grid IDs.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
